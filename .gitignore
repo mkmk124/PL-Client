@@ -424,3 +424,58 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+
+# Java and Gradle build outputs
+.gradle/
+.gradle-user-home/
+.loom-cache/
+build/
+*.class
+*.jar
+*.war
+hs_err_pid*.log
+
+# Minecraft and Prism runtime data
+.minecraft/
+run/
+runClient/
+runServer/
+saves/
+screenshots/
+crash-reports/
+logs/
+mods/
+resourcepacks/
+shaderpacks/
+server-resource-packs/
+/versions/
+/libraries/
+/assets/
+natives/
+options.txt
+servers.dat*
+usercache.json
+usernamecache.json
+launcher_profiles*.json
+launcher_accounts*.json
+accounts.json
+realms_persistence.json
+journeymap/data/
+chatlogs/
+friends.json
+
+# Local authentication, signing material and binary distributions
+.env
+.env.*
+secrets.json
+credentials.json
+tokens.json
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.dll
+*.exe
+*.zip
