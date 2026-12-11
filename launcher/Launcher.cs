@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Net;
 using System.Collections.Generic;
@@ -10,6 +10,13 @@ using System.Drawing;
 using System.Windows.Forms;
 using System.Web.Script.Serialization;
 using System.Security.Cryptography;
+
+[assembly: System.Reflection.AssemblyTitle("PL Client Launcher")]
+[assembly: System.Reflection.AssemblyProduct("PL Client")]
+[assembly: System.Reflection.AssemblyCompany("Frankly Frank")]
+[assembly: System.Reflection.AssemblyVersion("0.83.1.0")]
+[assembly: System.Reflection.AssemblyFileVersion("0.83.1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersion("0.83.1")]
 
 namespace PLClient {
  static class Program {
@@ -119,7 +126,7 @@ namespace PLClient {
     Progress("Checking installation...");validation=await Task.Run(()=>Verify());
     if(account==null||account.Expires<=DateTime.UtcNow)throw new Exception("Sign-in expired. Sign in again.");
     string cp=String.Join(";",((System.Collections.IList)manifest["classpath"]).Cast<object>().Select(v=>SafePath(Convert.ToString(v))));
-    var args=new List<string>{"-Xms1024M","-Xmx"+ram+"M","-XX:+UseShenandoahGC","-Dfabric.development=false","-Dminecraft.launcher.brand=PLClient","-Dminecraft.launcher.version=0.1.0","-cp",cp,Convert.ToString(manifest["mainClass"]),"--username",account.Name,"--version","1.21.1","--gameDir",game,"--assetsDir",SafePath("assets"),"--assetIndex","17","--uuid",account.Id,"--accessToken",account.Token,"--userType","msa","--versionType","release","--width","854","--height","480"};
+    var args=new List<string>{"-Xms1024M","-Xmx"+ram+"M","-XX:+UseShenandoahGC","-Dfabric.development=false","-Dminecraft.launcher.brand=PLClient","-Dminecraft.launcher.version="+Application.ProductVersion,"-cp",cp,Convert.ToString(manifest["mainClass"]),"--username",account.Name,"--version","1.21.1","--gameDir",game,"--assetsDir",SafePath("assets"),"--assetIndex","17","--uuid",account.Id,"--accessToken",account.Token,"--userType","msa","--versionType","release","--width","854","--height","480"};
     var psi=new ProcessStartInfo(SafePath("runtime/bin/javaw.exe"),String.Join(" ",args.Select(Quote))){WorkingDirectory=game,UseShellExecute=false};
     if(psi.Arguments.Length>30000)throw new Exception("Launch command too long.");
     running=Process.Start(psi);running.EnableRaisingEvents=true;running.Exited+=(s,e)=>{try{BeginInvoke((Action)(()=>{RefreshHome();Progress("Minecraft exited. See Diagnostics for game logs.");}));}catch{}};

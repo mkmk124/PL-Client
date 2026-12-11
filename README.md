@@ -29,13 +29,13 @@ This produces an unsigned `build/PL Client.exe`. Running the launcher also requi
 
 The source distribution uses the PL mark for the developer portrait and a Minecraft note-block sound for phone notifications. The local development edition has optional third-party recordings, artwork and cameos. Their files and the proprietary Discord Social SDK runtime are outside this distribution. The FNAF office slider appears only in builds containing the office artwork. Native Discord presence requires the matching official SDK runtime. Minecraft, its libraries and third-party mods are obtained through their respective distributors.
 
-## Windows code signing
+## Code signing policy
 
-A public release of the standalone executable requires signing through a trusted publisher. To inspect a downloaded executable in PowerShell, run `Get-AuthenticodeSignature -LiteralPath 'PL Client.exe'` and check its status and signer. A locally compiled executable is unsigned. The Microsoft Store can sign an MSIX package after certification. The SignPath Foundation also reviews eligible released open-source projects for free signing.
+Frankly Frank (`mkmk124`) maintains the launcher and reviews Windows releases. The signing scope is the PL Client launcher built from this repository. Developer previews are explicitly marked unsigned. A signed release must identify its source commit and be approved by the maintainer. A signing provider has yet to approve the project.
 
-- [Microsoft guidance for Smart App Control](https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/code-signing-for-smart-app-control)
-- [SignPath Foundation eligibility](https://signpath.org/terms)
-- [Microsoft Store code signing](https://learn.microsoft.com/en-us/windows/apps/publish/faq/get-started-with-the-microsoft-store)
+The launcher contacts Microsoft, Xbox, and Minecraft services when you start Microsoft sign-in or verify ownership. It keeps the resulting account tokens in memory during the session. The Minecraft mod has a separate, optional Discord integration.
+
+On Windows, inspect the downloaded launcher with `Get-AuthenticodeSignature -LiteralPath 'PL Client.exe'`. A signed release must report `Valid` and name the expected publisher. The release page lists a SHA-256 hash so you can also check your download.
 
 ## License
 
