@@ -1,0 +1,1 @@
+{"parent":"pi_terrainrestore:profile/office_entry","display":{"icon":{"id":"minecraft:purple_shulker_box"},"title":{"text":"Wrong Door"},"description":{"text":"Stay for Bonnie\u2019s jumpscare"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

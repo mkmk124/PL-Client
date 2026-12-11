@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:firework_rocket"},"title":{"text":"Quick Return"},"description":{"text":"Resume a retained world 5 times"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/resume","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

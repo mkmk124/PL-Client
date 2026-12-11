@@ -479,3 +479,9 @@ tokens.json
 *.dll
 *.exe
 *.zip
+
+# Local provisioning and signing material
+installation.json
+launcher-settings.json
+/mod/resources/pl-native/
+__pycache__/

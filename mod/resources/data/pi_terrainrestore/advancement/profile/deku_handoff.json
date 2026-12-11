@@ -1,0 +1,1 @@
+{"parent":"pi_terrainrestore:profile/ohsaynt","display":{"icon":{"id":"minecraft:green_candle"},"title":{"text":"Your Line, Deku"},"description":{"text":"Stay until Deku takes over from ohsaynt"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

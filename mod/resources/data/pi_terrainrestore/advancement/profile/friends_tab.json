@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:poppy"},"title":{"text":"Friendly Face"},"description":{"text":"Open the Friends tab"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/open","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

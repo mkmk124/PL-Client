@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:name_tag"},"title":{"text":"Identity Check"},"description":{"text":"Open the Account tab"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/open","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

@@ -1,0 +1,12 @@
+{
+  "stranger_text": {
+    "sounds": [
+      {
+        "name": "minecraft:block.note_block.pling",
+        "type": "event",
+        "pitch": 1.32
+      }
+    ],
+    "subtitle": "subtitles.pl.stranger_text"
+  }
+}

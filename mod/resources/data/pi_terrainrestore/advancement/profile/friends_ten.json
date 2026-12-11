@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:totem_of_undying"},"title":{"text":"Growing Network"},"description":{"text":"Have 10 Discord friends"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/friends_five","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

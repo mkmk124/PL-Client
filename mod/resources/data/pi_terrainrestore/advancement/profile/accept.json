@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:emerald"},"title":{"text":"Welcome Aboard"},"description":{"text":"Accept a friend request"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]],"parent":"pi_terrainrestore:profile/request"}

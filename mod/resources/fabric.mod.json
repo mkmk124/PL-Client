@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "pi_terrainrestore",
+  "version": "0.83.1",
+  "name": "PL client",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pi.terrainrestore.Restore",
+      "pi.terrainrestore.VideoFriendPeek"
+    ],
+    "modmenu": [
+      "pi.terrainrestore.MenuIntegration"
+    ],
+    "preLaunch": [
+      "pi.terrainrestore.SharedPreferencesBootstrap",
+      "pi.terrainrestore.EssentialDefaults"
+    ]
+  },
+  "mixins": [
+    "pi-terrainrestore.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "sodium": "*",
+    "distanthorizons": "3.4.1"
+  },
+  "authors": [
+    "Frankly Frank"
+  ],
+  "icon": "assets/pi_terrainrestore/icon.png",
+  "description": "PL client: terrain restoration, seamless world transitions and social interface.",
+  "license": "MIT",
+  "contact": {
+    "sources": "https://github.com/mkmk124/PL-Client"
+  }
+}

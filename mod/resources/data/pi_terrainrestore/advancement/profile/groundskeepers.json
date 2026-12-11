@@ -1,0 +1,1 @@
+{"parent":"pi_terrainrestore:profile/root","display":{"icon":{"id":"minecraft:music_disc_chirp"},"title":{"text":"Quiet at Last"},"description":{"text":"Defeat both singing groundskeepers in your world"},"frame":"task","show_toast":true,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

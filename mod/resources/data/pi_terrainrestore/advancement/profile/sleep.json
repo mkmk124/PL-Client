@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:red_bed"},"title":{"text":"Sweet Dreams"},"description":{"text":"Sleep in a Minecraft world"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]],"parent":"pi_terrainrestore:profile/open"}

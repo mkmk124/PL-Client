@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:tinted_glass"},"title":{"text":"At a Glance"},"description":{"text":"Enable optional message previews"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/dm_settings","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

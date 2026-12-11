@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:ink_sac"},"title":{"text":"Needle in a Haystack"},"description":{"text":"Type a real friend search"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/search","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

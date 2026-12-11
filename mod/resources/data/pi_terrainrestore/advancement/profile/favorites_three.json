@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:golden_carrot"},"title":{"text":"Inner Circle"},"description":{"text":"Have 3 current favourite friends"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/favorite","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

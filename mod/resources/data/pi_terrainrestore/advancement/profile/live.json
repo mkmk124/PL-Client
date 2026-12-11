@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:redstone_torch"},"title":{"text":"Live Connection"},"description":{"text":"Connect to Discord Social SDK"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]],"parent":"pi_terrainrestore:profile/linked"}

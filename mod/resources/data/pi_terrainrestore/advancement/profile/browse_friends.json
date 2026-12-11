@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:chiseled_bookshelf"},"title":{"text":"Next Page"},"description":{"text":"Browse another page of friends"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/friends","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

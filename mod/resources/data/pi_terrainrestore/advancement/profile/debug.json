@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:comparator"},"title":{"text":"Under the Hood"},"description":{"text":"Open the debug HUD with the island"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]],"parent":"pi_terrainrestore:profile/open"}

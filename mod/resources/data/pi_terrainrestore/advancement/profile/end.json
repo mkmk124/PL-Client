@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:dragon_breath"},"title":{"text":"The Other Side"},"description":{"text":"Enter the End with Discord linked"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]],"parent":"pi_terrainrestore:profile/nether"}

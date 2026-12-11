@@ -1,0 +1,1 @@
+{"parent":"pi_terrainrestore:profile/root","display":{"icon":{"id":"minecraft:music_disc_13"},"title":{"text":"Night Shift"},"description":{"text":"Enter the office through Music & Sounds"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

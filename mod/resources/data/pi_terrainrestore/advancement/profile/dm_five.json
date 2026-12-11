@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:book"},"title":{"text":"Inbox Regular"},"description":{"text":"Receive 5 direct messages with alerts enabled"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/dm_first","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

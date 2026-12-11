@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:ender_chest"},"title":{"text":"For Your Eyes Only"},"description":{"text":"Turn message previews off"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/dm_preview","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

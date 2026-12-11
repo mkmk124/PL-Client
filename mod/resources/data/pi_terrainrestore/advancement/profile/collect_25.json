@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:diamond"},"title":{"text":"Dedicated Collector"},"description":{"text":"Unlock 25 other PI achievements"},"frame":"challenge","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/collector","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

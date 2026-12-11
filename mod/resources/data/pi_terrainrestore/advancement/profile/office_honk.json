@@ -1,0 +1,1 @@
+{"parent":"pi_terrainrestore:profile/office_entry","display":{"icon":{"id":"minecraft:pufferfish"},"title":{"text":"If You Know, You Know"},"description":{"text":"Find the little joke on the office wall"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}

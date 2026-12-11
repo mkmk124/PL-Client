@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"minecraft:music_disc_cat"},"title":{"text":"Broadcasting Again"},"description":{"text":"Turn Rich Presence back on"},"frame":"task","show_toast":false,"announce_to_chat":false,"hidden":false},"parent":"pi_terrainrestore:profile/presence_off","criteria":{"earned":{"trigger":"minecraft:impossible"}},"requirements":[["earned"]]}
